@@ -1,0 +1,105 @@
+:root{
+    --primary-background-color: #f0fdf4;
+    --primary-font-color: lch(30.86% 36.45 150.29);
+    --button-color: #008236;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    background-color: var(--primary-background-color);
+    width: 100vw;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#logo{
+    height: 20rem;
+    width: 20rem;
+    aspect-ratio: 1/1;
+}
+#college_intro{
+    background-color: var(--primary-background-color);
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#college_intro h2{
+    color:var(--primary-font-color);
+    margin: 10px;
+}
+#college_intro p{
+    opacity: 0.7;
+}
+#register{
+    background-color: white;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px 0 0px 50px;
+    padding-left: -10px;
+    box-shadow: 0 0 8px rgb(170, 170, 170);
+}
+#container{
+    width: 30vw;
+}
+#container h2{
+    color: var(--primary-font-color);
+    padding: 10px;
+}
+#container> * {
+    padding: 10px;
+}
+#container p:nth-child(2){
+    color: var(--primary-font-color);
+    font-size: 12px;
+    opacity: 0.8;
+}
+#container form {
+    display: flex;
+    flex-direction: column;
+}
+#container form div{
+    display: flex;
+    gap: 10px;
+}
+#container form div label{
+    flex-grow: 1;
+}#container form div label input{
+    width: 90%;
+}
+#container form label{
+    padding-top: 10px;
+}
+#container form label input{
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+#email, #password{
+    width:100%;
+}
+#container button{
+    margin-top: 10px;
+    padding: 10px;
+    background-color: var(--button-color);
+    color: white;
+    border-style: none;
+    border-radius: 10px;
+}
+#container p:last-child{
+    text-align: center;
+    margin-top: 10px;
+}
+#container p:last-child a{
+    text-decoration: none;
+    color: var(--primary-font-color)
+}
